@@ -3,7 +3,9 @@
 
 **NLP, Machine Learning, Deep Learning & Interactive Dashboard**
 
-![WebMD ADR Detection Demo](images/WEBMED.gif)
+<p align="center">
+  <img src="images/WEBMED.gif" alt="WebMD ADR Detection Demo" width="500">
+</p>
 
 ## Overview
 
