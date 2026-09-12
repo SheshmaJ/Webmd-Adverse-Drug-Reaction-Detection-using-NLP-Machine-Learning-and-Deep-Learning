@@ -3,6 +3,8 @@
 
 **NLP, Machine Learning, Deep Learning & Interactive Dashboard**
 
+![WebMD ADR Detection Demo](images/WEBMED.gif)
+
 ## Overview
 
 Adverse Drug Reactions (ADRs) are an important patient-safety concern. Patients frequently describe medication side effects and treatment experiences in online reviews, but manually analyzing thousands of free-text reviews is difficult and time-consuming.
