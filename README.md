@@ -7,6 +7,14 @@
   <img src="images/WEBMED.gif" alt="WebMD ADR Detection Demo" width="500">
 </p>
 
+## 🚀 Live Application
+
+Explore the interactive ADR Insight AI dashboard for adverse drug 
+reaction detection using NLP, Machine Learning, and Deep Learning.
+
+[**Launch WebMed ADR Detection App**](https://webmed-adr-detection.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://webmed-adr-detection.streamlit.app/)
+
 ## Overview
 
 Adverse Drug Reactions (ADRs) are an important patient-safety concern. Patients frequently describe medication side effects and treatment experiences in online reviews, but manually analyzing thousands of free-text reviews is difficult and time-consuming.
