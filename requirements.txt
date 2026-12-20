@@ -8,3 +8,5 @@ nltk
 spacy
 contractions
 rapidfuzz
+plotly
+huggingface_hub
