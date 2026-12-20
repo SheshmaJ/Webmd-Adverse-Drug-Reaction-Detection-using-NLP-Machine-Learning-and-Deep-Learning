@@ -487,7 +487,7 @@ if ML_IMPORTS_OK:
     def load_artifacts():
         transformation = joblib.load("transformation.pkl")
         label_encoder = joblib.load("label_encoder.pkl")
-        model = keras.models.load_model("dropout_dnn.keras")
+        model = keras.models.load_model("dropout_dnn.keras",compile=False)
         return transformation, label_encoder, model
 
     @st.cache_data
@@ -506,8 +506,9 @@ if ML_IMPORTS_OK:
                 token=os.environ.get("HF_TOKEN")
             )
 
-        df = pd.read_csv(csv_path)
+        df = pd.read_csv(csv_path,usecols=["drug", "official_adrs_str"])
         drug_freq = df["drug"].value_counts()
+        df = df.drop_duplicates(ignore_index=True)
         return df, drug_freq
 
     try:
@@ -708,7 +709,7 @@ if analyze_clicked:
             if hasattr(X, "toarray"):
                 X = X.toarray()
 
-            prediction = model.predict(X, verbose=0)
+            prediction = model(X, training=False).numpy()
             pred = np.argmax(prediction, axis=1)[0]
             category = label_encoder.inverse_transform([pred])[0]
             cats = label_encoder.inverse_transform(np.arange(len(prediction[0])))
